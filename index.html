@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Siddharth Kale — 3D Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r150/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+</head>
+<body>
+  
+  <canvas id="bg"></canvas>
+  <div class="overlay">
+    <header class="topbar">
+      <div class="brand">
+        
+        <div>
+          <div class="name">Siddharth Kale</div>
+          <div class="role">Java Full Stack Developer • AI Engineer</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certifications</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </header>
+    <main class="hero">
+      <section class="hero-left card" data-tilt data-tilt-max="12">
+        <h1 class="hero-title">Hi, I'm <span class="accent">Siddharth</span></h1>
+        <p class="lead">
+          Results-driven Software Engineer | Java Full Stack Developer and AI Enthusiast.
+          I build scalable web apps using Java, Spring Boot, and modern front-end stacks.
+        </p>
+
+        <div class="actions">
+          
+
+
+
+          <a href="files/resume.png" download="Siddharth-Kale-Resume" class="button-canva">
+    📄 Download Resume
+</a>
+
+<a href="https://www.linkedin.com/in/siddharth-kale-03a2182b2" target="_blank" class="button-canva">
+    🔗 LinkedIn Profile
+</a>
+
+
+
+        </div>
+<div class="stats">
+  <div><strong id="internships">2</strong><span>internships</span></div>
+  <div><strong id="projects">3</strong><span>projects</span></div>
+  <div><strong id="Tech Training">2</strong><span>Tech Trainings</span></div>
+</div>
+      </section>
+
+      <aside class="hero-right card profile" data-tilt data-tilt-max="8">
+        <img src="images/profile.jpg" alt="Siddharth" class="avatar">
+
+
+        <div class="profile-meta">
+          <div class="meta-row"><strong>Location</strong><span>Maharashtra, India</span></div>
+          <div class="meta-row"><strong>Email</strong><span><a href="mailto:siddharthkale2437@gmail.com">siddharthkale2437@gmail.com</a></span></div>
+          <div class="meta-row"><strong>Phone</strong><span>+91 8208649939</span></div>
+        </div>
+      </aside>
+    </main>
+
+
+    <section id="about" class="card section">
+      <h2>Summary</h2>
+      <p>
+        Results-driven Software Engineer with expertise in Java (Core, Advanced, JDBC, JSP, Servlets, Spring Boot, Hibernate, Microservices),
+        and web development (HTML, CSS, JavaScript, React). Skilled in designing and deploying scalable applications.
+      </p>
+    </section>
+
+  
+    <section id="experience" class="card section">
+      <h2>Experience</h2>
+
+      <div class="timeline">
+        <article class="timeline-item" data-tilt data-tilt-max="6">
+          <h3>Artificial Intelligence Engineer — HexSoftwares (Internship)</h3>
+          <p class="sub">Jul 2025 — Present · Remote</p>
+          <ul>
+            <li>Working on AI & prompt engineering tasks and production-ready model integrations.</li>
+            <li>Built prompt pipelines and tools to optimize model performance.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item" data-tilt data-tilt-max="6">
+          <h3>Web Developer — The Sparks Foundation (Internship)</h3>
+          <p class="sub">Feb 2024 — Mar 2024 · Remote</p>
+          <ul>
+            <li>Developed responsive web pages using HTML, CSS and JavaScript.</li>
+            <li>Implemented UI components and collaborated using Agile practices.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item" data-tilt data-tilt-max="6">
+          <h3>Agile Virtual Intern — Cognizant</h3>
+          <p class="sub">May 2023 — Jun 2023 · Remote</p>
+          <ul>
+            <li>Hands-on Agile & Scrum; participated in sprints, planning and retrospectives.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+   
+    <section id="education" class="card section">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><strong>B.Sc. Computer Science</strong> — MIT Arts, Commerce & Science College (2021–2024) • Grade: A</div>
+        <div><strong>Java FullStack Development</strong> — Codenera (Sep 2024 – Apr 2025)</div>
+      </div>
+    </section>
+
+   
+    <section id="projects" class="card section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="project" data-tilt data-tilt-max="10">
+          <h3>E-Commerce Web App</h3>
+          <p>Full-stack e-commerce with auth, cart, admin panel. Tech: Java, Spring Boot, MySQL, HTML/CSS, JS.</p>
+        </article>
+
+        <article class="project" data-tilt data-tilt-max="10">
+          <h3>Tours & Travels Management System</h3>
+          <p>Developed using React.js, Java (JSP/Servlets), Spring Boot and MySQL — user authentication & booking flows.</p>
+        </article>
+
+        <article class="project" data-tilt data-tilt-max="10">
+          <h3>Laptop/Desktop Rental System</h3>
+          <p>Booking, inventory tracking, and client records. Tech: PHP, MySQL, JavaScript.</p>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="skills" class="card section">
+      <h2>Skills</h2>
+      <div class="chips">
+      
+        <span>Java</span><span>Spring Boot</span><span>JSP</span><span>Servlets</span>
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+        <span>MySQL</span><span>Git</span><span>AI / Prompt Engineering</span><span>DevOps</span><span>SDLC</span><span>Agile</span>
+      </div>
+    </section>
+
+    
+    <section id="certs" class="card section">
+      <h2>Licenses & Certifications</h2>
+      <ul class="cert-list">
+        
+        <li>ChatGPT Prompt Engineering for Developers — DeepLearning.AI (Jul 2025)</li>
+        <li>SQL — HackerRank (Jul 2025)</li>
+       
+       
+        <li>DevOps Engineer Certification — OneRoadmap (Jun 2025)</li>
+        <li>Java Certifications — HackerRank & OneRoadmap (Jun–May 2025)</li>
+        
+        
+        <li>Scaler — Java Course: Mastering the Fundamentals (Apr 2025)</li>
+        <li>AI Engineer Certification — OneRoadmap (May 2025)</li>
+        <li>SQL vs NoSQL — Scaler (Apr 2025)</li>
+        <li>SEO — Coursera (Aug 2024)</li>
+        <li>Full Stack Development — ExcelR (Jan 2024)</li>
+        <li>Python Programming — HCL GUVI (Nov 2023)</li>
+      </ul>
+    </section>
+
+   
+    <section id="contact" class="card section">
+      <h2>Contact</h2>
+      <form id="contactForm" onsubmit="return submitForm(event)">
+        <input id="name" placeholder="Your name" required>
+        <input id="email" placeholder="Your email" required type="email">
+        <textarea id="message" placeholder="Message" rows="4" required></textarea>
+        <div class="row">
+          <button class="btn primary" type="submit">Send</button>
+          <a class="btn ghost" href="mailto:siddharthkale2437@gmail.com">Email Direct</a>
+        </div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> Siddharth Kale — <a href="https://www.linkedin.com/in/siddharth-kale-03a2182b2" target="_blank">LinkedIn</a></div>
+    </footer>
+  </div>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
